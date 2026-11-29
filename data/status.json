@@ -1,8 +1,8 @@
 {
-  "run_time": "2026-11-29T10:36:23Z",
+  "run_time": "2026-11-29T16:58:36Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 14,
-  "open": 8746,
+  "open": 8747,
   "new_today": 1,
   "removed_today": 6,
   "sources": [
@@ -94,7 +94,7 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 502
+      "count": 503
     },
     {
       "name": "openai",
