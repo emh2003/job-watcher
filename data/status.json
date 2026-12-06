@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-06T10:31:40Z",
+  "run_time": "2026-12-06T17:14:30Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 21,
   "open": 8704,
-  "new_today": 1,
-  "removed_today": 5,
+  "new_today": 2,
+  "removed_today": 6,
   "sources": [
     {
       "name": "stripe",
@@ -54,7 +54,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 846
+      "count": 845
     },
     {
       "name": "janestreet",
@@ -120,7 +120,7 @@
     {
       "name": "doordash",
       "ok": true,
-      "count": 401
+      "count": 402
     }
   ]
 }
