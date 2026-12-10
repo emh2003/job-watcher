@@ -1,35 +1,35 @@
 {
-  "run_time": "2026-12-09T23:30:17Z",
+  "run_time": "2026-12-10T16:57:50Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 24,
-  "open": 7683,
-  "new_today": 152,
-  "removed_today": 1095,
+  "days_with_success": 25,
+  "open": 7704,
+  "new_today": 94,
+  "removed_today": 88,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 739
+      "count": 733
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 255
+      "count": 253
     },
     {
       "name": "block",
       "ok": true,
-      "count": 180
+      "count": 181
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 184
+      "count": 185
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 223
+      "count": 224
     },
     {
       "name": "sofi",
@@ -49,12 +49,12 @@
     {
       "name": "carta",
       "ok": true,
-      "count": 68
+      "count": 66
     },
     {
       "name": "databricks",
       "ok": true,
-      "count": 820
+      "count": 821
     },
     {
       "name": "janestreet",
@@ -64,12 +64,12 @@
     {
       "name": "point72",
       "ok": true,
-      "count": 200
+      "count": 198
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 274
+      "count": 278
     },
     {
       "name": "palantir",
@@ -79,37 +79,37 @@
     {
       "name": "veeva",
       "ok": true,
-      "count": 882
+      "count": 884
     },
     {
       "name": "ramp",
       "ok": true,
-      "count": 187
+      "count": 189
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 138
+      "count": 140
     },
     {
       "name": "airwallex",
       "ok": true,
-      "count": 522
+      "count": 527
     },
     {
       "name": "openai",
       "ok": true,
-      "count": 878
+      "count": 893
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 386
+      "count": 378
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 410
+      "count": 415
     },
     {
       "name": "servicenow",
@@ -119,7 +119,7 @@
     {
       "name": "doordash",
       "ok": true,
-      "count": 401
+      "count": 403
     }
   ]
 }
