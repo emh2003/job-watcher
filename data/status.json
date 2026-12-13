@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-12T16:59:31Z",
+  "run_time": "2026-12-13T00:12:35Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 27,
+  "days_with_success": 28,
   "open": 7677,
-  "new_today": 59,
-  "removed_today": 64,
+  "new_today": 3,
+  "removed_today": 3,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 734
+      "count": 732
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 243
+      "count": 245
     },
     {
       "name": "block",
@@ -99,12 +99,12 @@
     {
       "name": "openai",
       "ok": true,
-      "count": 905
+      "count": 904
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 373
+      "count": 374
     },
     {
       "name": "experian",
