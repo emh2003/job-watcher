@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-13T16:09:25Z",
+  "run_time": "2026-12-13T23:52:55Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 28,
-  "open": 7677,
-  "new_today": 8,
-  "removed_today": 8,
+  "open": 7674,
+  "new_today": 9,
+  "removed_today": 12,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 731
+      "count": 730
     },
     {
       "name": "coinbase",
@@ -19,7 +19,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 187
+      "count": 186
     },
     {
       "name": "robinhood",
@@ -54,7 +54,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 802
+      "count": 801
     },
     {
       "name": "janestreet",
@@ -69,7 +69,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 268
+      "count": 267
     },
     {
       "name": "palantir",
@@ -109,7 +109,7 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 418
+      "count": 419
     },
     {
       "name": "servicenow",
