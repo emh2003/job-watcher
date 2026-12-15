@@ -1,25 +1,25 @@
 {
-  "run_time": "2026-12-15T05:17:16Z",
+  "run_time": "2026-12-15T21:49:02Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 30,
-  "open": 7608,
-  "new_today": 86,
-  "removed_today": 127,
+  "open": 7611,
+  "new_today": 207,
+  "removed_today": 251,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 735
+      "count": 734
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 229
+      "count": 227
     },
     {
       "name": "block",
       "ok": true,
-      "count": 181
+      "count": 175
     },
     {
       "name": "robinhood",
@@ -34,12 +34,12 @@
     {
       "name": "sofi",
       "ok": true,
-      "count": 62
+      "count": 60
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 280
+      "count": 281
     },
     {
       "name": "chime",
@@ -49,12 +49,12 @@
     {
       "name": "carta",
       "ok": true,
-      "count": 63
+      "count": 62
     },
     {
       "name": "databricks",
       "ok": true,
-      "count": 792
+      "count": 783
     },
     {
       "name": "janestreet",
@@ -69,12 +69,12 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 258
+      "count": 306
     },
     {
       "name": "palantir",
       "ok": true,
-      "count": 310
+      "count": 312
     },
     {
       "name": "veeva",
@@ -84,7 +84,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 187
+      "count": 184
     },
     {
       "name": "plaid",
@@ -99,17 +99,17 @@
     {
       "name": "openai",
       "ok": true,
-      "count": 905
+      "count": 903
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 351
+      "count": 337
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 424
+      "count": 416
     },
     {
       "name": "servicenow",
