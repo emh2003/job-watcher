@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-16T03:46:34Z",
+  "run_time": "2026-12-16T13:33:37Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 31,
-  "open": 7608,
-  "new_today": 28,
-  "removed_today": 33,
+  "open": 7593,
+  "new_today": 50,
+  "removed_today": 73,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 736
+      "count": 735
     },
     {
       "name": "coinbase",
@@ -54,7 +54,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 787
+      "count": 779
     },
     {
       "name": "janestreet",
@@ -69,7 +69,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 305
     },
     {
       "name": "palantir",
@@ -79,7 +79,7 @@
     {
       "name": "veeva",
       "ok": true,
-      "count": 874
+      "count": 873
     },
     {
       "name": "ramp",
@@ -94,22 +94,22 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 530
+      "count": 528
     },
     {
       "name": "openai",
       "ok": true,
-      "count": 902
+      "count": 904
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 338
+      "count": 333
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 417
+      "count": 412
     },
     {
       "name": "servicenow",
@@ -119,7 +119,7 @@
     {
       "name": "doordash",
       "ok": true,
-      "count": 394
+      "count": 400
     }
   ]
 }
