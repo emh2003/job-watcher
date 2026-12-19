@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-19T08:02:28Z",
+  "run_time": "2026-12-19T14:16:11Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 34,
-  "open": 7562,
+  "open": 7557,
   "new_today": 128,
-  "removed_today": 119,
+  "removed_today": 124,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 742
+      "count": 741
     },
     {
       "name": "coinbase",
@@ -79,7 +79,7 @@
     {
       "name": "veeva",
       "ok": true,
-      "count": 873
+      "count": 872
     },
     {
       "name": "ramp",
@@ -99,17 +99,17 @@
     {
       "name": "openai",
       "ok": true,
-      "count": 908
+      "count": 907
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 320
+      "count": 319
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 396
+      "count": 395
     },
     {
       "name": "servicenow",
