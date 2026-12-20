@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-19T14:16:11Z",
+  "run_time": "2026-12-20T08:20:00Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 34,
-  "open": 7557,
-  "new_today": 128,
-  "removed_today": 124,
+  "days_with_success": 35,
+  "open": 7553,
+  "new_today": 0,
+  "removed_today": 5,
   "sources": [
     {
       "name": "stripe",
@@ -24,12 +24,12 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 214
+      "count": 215
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 219
+      "count": 218
     },
     {
       "name": "sofi",
@@ -99,7 +99,7 @@
     {
       "name": "openai",
       "ok": true,
-      "count": 907
+      "count": 904
     },
     {
       "name": "wise",
@@ -119,7 +119,7 @@
     {
       "name": "doordash",
       "ok": true,
-      "count": 389
+      "count": 388
     }
   ]
 }
