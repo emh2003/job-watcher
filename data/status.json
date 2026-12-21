@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-20T14:37:58Z",
+  "run_time": "2026-12-21T09:05:56Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 35,
-  "open": 7553,
-  "new_today": 1,
-  "removed_today": 6,
+  "days_with_success": 36,
+  "open": 7536,
+  "new_today": 17,
+  "removed_today": 35,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 741
+      "count": 735
     },
     {
       "name": "coinbase",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 215
+      "count": 214
     },
     {
       "name": "affirm",
@@ -39,7 +39,7 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 283
+      "count": 278
     },
     {
       "name": "chime",
@@ -59,7 +59,7 @@
     {
       "name": "janestreet",
       "ok": true,
-      "count": 214
+      "count": 215
     },
     {
       "name": "point72",
@@ -69,7 +69,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 307
     },
     {
       "name": "palantir",
@@ -79,7 +79,7 @@
     {
       "name": "veeva",
       "ok": true,
-      "count": 872
+      "count": 871
     },
     {
       "name": "ramp",
@@ -99,17 +99,17 @@
     {
       "name": "openai",
       "ok": true,
-      "count": 904
+      "count": 907
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 320
+      "count": 314
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 395
+      "count": 392
     },
     {
       "name": "servicenow",
