@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-21T09:05:56Z",
+  "run_time": "2026-12-21T17:57:57Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 36,
-  "open": 7536,
-  "new_today": 17,
-  "removed_today": 35,
+  "open": 7501,
+  "new_today": 47,
+  "removed_today": 104,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 735
+      "count": 732
     },
     {
       "name": "coinbase",
@@ -19,22 +19,22 @@
     {
       "name": "block",
       "ok": true,
-      "count": 178
+      "count": 179
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 214
+      "count": 213
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 218
+      "count": 215
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 67
+      "count": 69
     },
     {
       "name": "brex",
@@ -49,27 +49,27 @@
     {
       "name": "carta",
       "ok": true,
-      "count": 62
+      "count": 61
     },
     {
       "name": "databricks",
       "ok": true,
-      "count": 744
+      "count": 733
     },
     {
       "name": "janestreet",
       "ok": true,
-      "count": 215
+      "count": 214
     },
     {
       "name": "point72",
       "ok": true,
-      "count": 200
+      "count": 199
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 307
+      "count": 319
     },
     {
       "name": "palantir",
@@ -79,7 +79,7 @@
     {
       "name": "veeva",
       "ok": true,
-      "count": 871
+      "count": 867
     },
     {
       "name": "ramp",
@@ -99,17 +99,17 @@
     {
       "name": "openai",
       "ok": true,
-      "count": 907
+      "count": 898
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 314
+      "count": 304
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 392
+      "count": 389
     },
     {
       "name": "servicenow",
@@ -119,7 +119,7 @@
     {
       "name": "doordash",
       "ok": true,
-      "count": 388
+      "count": 385
     }
   ]
 }
