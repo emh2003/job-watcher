@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-23T08:53:06Z",
+  "run_time": "2026-12-23T15:51:02Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 38,
-  "open": 7450,
-  "new_today": 65,
-  "removed_today": 85,
+  "open": 7441,
+  "new_today": 89,
+  "removed_today": 119,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 727
+      "count": 728
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 220
+      "count": 219
     },
     {
       "name": "block",
@@ -29,7 +29,7 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 209
+      "count": 203
     },
     {
       "name": "sofi",
@@ -54,22 +54,22 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 730
+      "count": 728
     },
     {
       "name": "janestreet",
       "ok": true,
-      "count": 215
+      "count": 213
     },
     {
       "name": "point72",
       "ok": true,
-      "count": 197
+      "count": 195
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 311
+      "count": 310
     },
     {
       "name": "palantir",
@@ -79,7 +79,7 @@
     {
       "name": "veeva",
       "ok": true,
-      "count": 860
+      "count": 866
     },
     {
       "name": "ramp",
@@ -94,17 +94,17 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 524
+      "count": 525
     },
     {
       "name": "openai",
       "ok": true,
-      "count": 892
+      "count": 891
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 285
+      "count": 280
     },
     {
       "name": "experian",
@@ -119,7 +119,7 @@
     {
       "name": "doordash",
       "ok": true,
-      "count": 391
+      "count": 394
     }
   ]
 }
