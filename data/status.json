@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-22T15:56:04Z",
+  "run_time": "2026-12-23T08:53:06Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 37,
-  "open": 7465,
-  "new_today": 77,
-  "removed_today": 126,
+  "days_with_success": 38,
+  "open": 7450,
+  "new_today": 65,
+  "removed_today": 85,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 732
+      "count": 727
     },
     {
       "name": "coinbase",
@@ -19,47 +19,47 @@
     {
       "name": "block",
       "ok": true,
-      "count": 173
+      "count": 176
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 219
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 211
+      "count": 209
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 71
+      "count": 73
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 283
+      "count": 279
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 77
+      "count": 74
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 63
+      "count": 62
     },
     {
       "name": "databricks",
       "ok": true,
-      "count": 727
+      "count": 730
     },
     {
       "name": "janestreet",
       "ok": true,
-      "count": 214
+      "count": 215
     },
     {
       "name": "point72",
@@ -69,7 +69,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 317
+      "count": 311
     },
     {
       "name": "palantir",
@@ -84,17 +84,17 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 181
+      "count": 180
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 126
+      "count": 127
     },
     {
       "name": "airwallex",
       "ok": true,
-      "count": 521
+      "count": 524
     },
     {
       "name": "openai",
@@ -104,12 +104,12 @@
     {
       "name": "wise",
       "ok": true,
-      "count": 292
+      "count": 285
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 384
+      "count": 383
     },
     {
       "name": "servicenow",
