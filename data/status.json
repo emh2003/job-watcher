@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T08:46:18Z",
+  "run_time": "2026-12-26T14:56:28Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 41,
-  "open": 7377,
+  "open": 7375,
   "new_today": 0,
-  "removed_today": 4,
+  "removed_today": 7,
   "sources": [
     {
       "name": "stripe",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 218
+      "count": 217
     },
     {
       "name": "affirm",
@@ -69,7 +69,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 307
+      "count": 306
     },
     {
       "name": "palantir",
