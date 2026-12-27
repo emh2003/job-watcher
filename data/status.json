@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-27T08:58:09Z",
+  "run_time": "2026-12-27T15:24:51Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 42,
-  "open": 7374,
+  "open": 7375,
   "new_today": 0,
-  "removed_today": 2,
+  "removed_today": 3,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 721
+      "count": 722
     },
     {
       "name": "coinbase",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 218
     },
     {
       "name": "affirm",
@@ -109,7 +109,7 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 367
+      "count": 366
     },
     {
       "name": "servicenow",
