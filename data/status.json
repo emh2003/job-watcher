@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T14:56:28Z",
+  "run_time": "2026-12-27T08:58:09Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 41,
-  "open": 7375,
+  "days_with_success": 42,
+  "open": 7374,
   "new_today": 0,
-  "removed_today": 7,
+  "removed_today": 2,
   "sources": [
     {
       "name": "stripe",
@@ -54,7 +54,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 719
+      "count": 717
     },
     {
       "name": "janestreet",
@@ -69,7 +69,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 307
     },
     {
       "name": "palantir",
