@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-30T09:29:26Z",
+  "run_time": "2026-12-30T16:14:23Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 45,
-  "open": 7305,
-  "new_today": 22,
-  "removed_today": 35,
+  "open": 7297,
+  "new_today": 33,
+  "removed_today": 56,
   "sources": [
     {
       "name": "stripe",
@@ -19,7 +19,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 170
+      "count": 172
     },
     {
       "name": "robinhood",
@@ -29,7 +29,7 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 199
+      "count": 197
     },
     {
       "name": "sofi",
@@ -54,7 +54,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 686
+      "count": 684
     },
     {
       "name": "janestreet",
@@ -64,12 +64,12 @@
     {
       "name": "point72",
       "ok": true,
-      "count": 201
+      "count": 200
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 297
+      "count": 294
     },
     {
       "name": "palantir",
@@ -109,7 +109,7 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 364
+      "count": 362
     },
     {
       "name": "servicenow",
