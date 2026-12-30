@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-29T16:36:17Z",
+  "run_time": "2026-12-30T09:29:26Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 44,
-  "open": 7314,
-  "new_today": 17,
-  "removed_today": 59,
+  "days_with_success": 45,
+  "open": 7305,
+  "new_today": 22,
+  "removed_today": 35,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 719
+      "count": 720
     },
     {
       "name": "coinbase",
@@ -19,22 +19,22 @@
     {
       "name": "block",
       "ok": true,
-      "count": 171
+      "count": 170
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 214
+      "count": 219
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 197
+      "count": 199
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 75
+      "count": 77
     },
     {
       "name": "brex",
@@ -54,7 +54,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 690
+      "count": 686
     },
     {
       "name": "janestreet",
@@ -64,12 +64,12 @@
     {
       "name": "point72",
       "ok": true,
-      "count": 202
+      "count": 201
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 299
+      "count": 297
     },
     {
       "name": "palantir",
@@ -84,32 +84,32 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 178
+      "count": 176
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 124
+      "count": 123
     },
     {
       "name": "airwallex",
       "ok": true,
-      "count": 519
+      "count": 518
     },
     {
       "name": "openai",
       "ok": true,
-      "count": 874
+      "count": 875
     },
     {
       "name": "wise",
       "ok": true,
-      "count": 262
+      "count": 259
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 368
+      "count": 364
     },
     {
       "name": "servicenow",
@@ -119,7 +119,7 @@
     {
       "name": "doordash",
       "ok": true,
-      "count": 396
+      "count": 395
     }
   ]
 }
