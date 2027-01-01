@@ -1,10 +1,10 @@
 {
-  "run_time": "2027-01-01T09:54:10Z",
+  "run_time": "2027-01-01T16:46:24Z",
   "first_run_date": "2026-11-16",
   "days_with_success": 47,
-  "open": 7257,
+  "open": 7253,
   "new_today": 5,
-  "removed_today": 26,
+  "removed_today": 30,
   "sources": [
     {
       "name": "stripe",
@@ -19,7 +19,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 173
+      "count": 172
     },
     {
       "name": "robinhood",
@@ -104,7 +104,7 @@
     {
       "name": "wise",
       "ok": true,
-      "count": 256
+      "count": 253
     },
     {
       "name": "experian",
