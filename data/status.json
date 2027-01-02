@@ -1,30 +1,30 @@
 {
-  "run_time": "2027-01-01T16:46:24Z",
+  "run_time": "2027-01-02T09:18:34Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 47,
-  "open": 7253,
-  "new_today": 5,
-  "removed_today": 30,
+  "days_with_success": 48,
+  "open": 7250,
+  "new_today": 1,
+  "removed_today": 6,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 717
+      "count": 716
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 211
+      "count": 210
     },
     {
       "name": "block",
       "ok": true,
-      "count": 172
+      "count": 173
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 199
+      "count": 201
     },
     {
       "name": "affirm",
@@ -69,7 +69,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 283
+      "count": 282
     },
     {
       "name": "palantir",
@@ -94,7 +94,7 @@
     {
       "name": "airwallex",
       "ok": true,
-      "count": 516
+      "count": 513
     },
     {
       "name": "openai",
